@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Sports | Government of India</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h3 style="margin-top: 20px; color: var(--navy); font-weight: 600;">Department of Sports</h3>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="gov-text">
+                GOVERNMENT OF INDIA | MINISTRY OF YOUTH AFFAIRS AND SPORTS
+            </div>
+            <div class="top-links">
+                <a href="#main-content">Skip to Main Content</a>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" alt="Gov of India Emblem">
+                <div class="logo-text">
+                    <h1>Department of Sports</h1>
+                    <p>Government of India</p>
+                </div>
+            </a>
+
+            <!-- <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#schemes">Schemes</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul> -->
+
+            <div class="controls">
+                <button class="theme-toggle" id="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <!-- Background Video -->
+            <video autoplay loop muted playsinline class="hero-video">
+                <!-- IMPORTANT: Ensure your video file is named 'hero-video.mp4' and is in the same folder as this HTML file -->
+                <source src="hero-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <!-- Overlay to maintain text readability -->
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <h1>Empowering the Nation Through Sports</h1>
+                <p>Building a robust sports ecosystem, nurturing talent, and achieving excellence on the global stage.</p>
+                <div class="hero-btns">
+                    <a href="#schemes" class="btn btn-primary">Explore Schemes</a>
+                    <a href="#events" class="btn btn-outline">View Events</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container fade-in">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h2 class="section-title left-align">About the Department</h2>
+                        <p>The Department of Sports, under the Ministry of Youth Affairs and Sports, is the apex body responsible for the promotion of sports and games in the country. We strive to create an environment where sports is accessible to all and excellence is recognized and supported.</p>
+                        <p>Our initiatives range from grassroots level talent identification to providing world-class training facilities for elite athletes representing India at international platforms.</p>
+                        
+                        <div class="mission-vision">
+                            <div class="mv-card">
+                                <i class="fas fa-bullseye"></i>
+                                <h4>Our Mission</h4>
+                                <p>To create a culture of sports and fitness, and excel in major international tournaments.</p>
+                            </div>
+                            <div class="mv-card">
+                                <i class="fas fa-eye"></i>
+                                <h4>Our Vision</h4>
+                                <p>India as a sporting superpower with broad-based participation across all regions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sports Stadium">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Counter -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item fade-in">
+                        <i class="fas fa-running"></i>
+                        <h2 class="counter" data-target="15000">0</h2>
+                        <p>Athletes Supported</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <i class="fas fa-building"></i>
+                        <h2 class="counter" data-target="250">0</h2>
+                        <p>Training Centers (SAI)</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <i class="fas fa-medal"></i>
+                        <h2 class="counter" data-target="107">0</h2>
+                        <p>Medals (Asian Games '23)</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <i class="fas fa-handshake"></i>
+                        <h2 class="counter" data-target="15">0</h2>
+                        <p>Active Schemes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Government Schemes -->
+        <section id="schemes" class="section-padding schemes-section">
+            <div class="container">
+                <h2 class="section-title">Sports Programs & Schemes</h2>
+                <p class="section-subtitle">Discover initiatives designed to identify, nurture, and support sporting talent across India.</p>
+
+                <div class="filter-container fade-in">
+                    <button class="filter-btn active" data-filter="all">All Schemes</button>
+                    <button class="filter-btn" data-filter="grassroots">Grassroots</button>
+                    <button class="filter-btn" data-filter="elite">Elite Athletes</button>
+                    <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+                </div>
+
+                <div class="cards-grid fade-in">
+                    <div class="card" data-category="grassroots">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1574629810360-7efbb92f392f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="card-content">
+                            <span class="card-category">Grassroots</span>
+                            <h3 class="card-title">Khelo India</h3>
+                            <p class="card-desc">National Programme for Development of Sports to revive sports culture in India at the grass-root level.</p>
+                            <a href="#" class="card-link view-scheme" data-id="khelo-india">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="elite">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1552674605-db6ffd4facb5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="card-content">
+                            <span class="card-category">Elite Athletes</span>
+                            <h3 class="card-title">TOPS (Target Olympic Podium Scheme)</h3>
+                            <p class="card-desc">Providing assistance to India's top athletes for Olympic and Paralympic preparations.</p>
+                            <a href="#" class="card-link view-scheme" data-id="tops">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="card" data-category="grassroots">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="card-content">
+                            <span class="card-category">Grassroots</span>
+                            <h3 class="card-title">Fit India Movement</h3>
+                            <p class="card-desc">A nation-wide campaign encouraging people to adopt physical activity and sports in their everyday lives.</p>
+                            <a href="#" class="card-link view-scheme" data-id="fit-india">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-category="infrastructure">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                        <div class="card-content">
+                            <span class="card-category">Infrastructure</span>
+                            <h3 class="card-title">Urban Sports Infrastructure Scheme (USIS)</h3>
+                            <p class="card-desc">Creation of synthetic athletic tracks, hockey fields, and multi-purpose halls globally.</p>
+                            <a href="#" class="card-link view-scheme" data-id="usis">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events & Tournaments -->
+        <section id="events" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Stay updated with major national and international tournaments.</p>
+
+                <div class="featured-event fade-in">
+                    <div class="event-info">
+                        <h3>National Games 2026</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Uttarakhand, India</p>
+                        <p><i class="fas fa-calendar-alt"></i> Jan 28, 2026 - Feb 14, 2026</p>
+                        <button id="registerBtn" class="btn btn-primary btn-margin">Register Now</button>
+                    </div>
+                    <div class="event-countdown">
+                        <h4 class="countdown-title">Event Starts In:</h4>
+                        <div class="countdown" id="countdown">
+                            <div class="time-box">
+                                <span id="days">00</span>
+                                <small>Days</small>
+                            </div>
+                            <div class="time-box">
+                                <span id="hours">00</span>
+                                <small>Hours</small>
+                            </div>
+                            <div class="time-box">
+                                <span id="minutes">00</span>
+                                <small>Minutes</small>
+                            </div>
+                            <div class="time-box">
+                                <span id="seconds">00</span>
+                                <small>Seconds</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medal Tally -->
+        <section id="achievements" class="section-padding medal-tally">
+            <div class="container fade-in">
+                <h2 class="section-title">Recent Achievements</h2>
+                <p class="section-subtitle">Asian Games 2023 - Hangzhou, China (Historic 107 Medals)</p>
+                
+                <div class="table-responsive">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th>Discipline</th>
+                                <th><i class="fas fa-medal medal-icon gold"></i> Gold</th>
+                                <th><i class="fas fa-medal medal-icon silver"></i> Silver</th>
+                                <th><i class="fas fa-medal medal-icon bronze"></i> Bronze</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Athletics</td>
+                                <td>6</td>
+                                <td>14</td>
+                                <td>9</td>
+                                <td><strong>29</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Shooting</td>
+                                <td>7</td>
+                                <td>9</td>
+                                <td>6</td>
+                                <td><strong>22</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Archery</td>
+                                <td>5</td>
+                                <td>2</td>
+                                <td>2</td>
+                                <td><strong>9</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Wrestling</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>5</td>
+                                <td><strong>6</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Boxing</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>4</td>
+                                <td><strong>5</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="text-center mt-20">
+                    <button id="viewTallyBtn" class="btn btn-primary">View Complete Tally</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section-padding faq-section">
+            <div class="container fade-in">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Find answers to common queries about schemes and registrations.</p>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            How can an athlete apply for the TOPS scheme?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Athletes are selected for the Target Olympic Podium Scheme (TOPS) by a dedicated Mission Olympic Cell (MOC) based on their current performance metrics, world rankings, and potential to win medals at the Olympics. Athletes do not apply directly.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            What is the age limit for Khelo India Youth Games?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>The Khelo India Youth Games are held in two categories: Under-17 years (for school students) and Under-21 years (for college students).</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            How do I locate a SAI Training Center near me?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>You can locate the nearest Sports Authority of India (SAI) facility using the 'Training Centers' directory on this portal, which allows filtering by State and Discipline.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            Are there any cash awards for international medalists?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes, the Ministry provides Special Cash Awards to winners of medals in international sports events and their coaches under the 'Scheme of Special Awards to Medal Winners in International Sports Events'.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container fade-in">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with the Department of Sports for queries and support.</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Headquarters</h3>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Address:</strong><br>
+                                Room No. 3, C-Wing, Shastri Bhawan,<br>
+                                Dr. Rajendra Prasad Road, New Delhi - 110001
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone:</strong><br>
+                                +91 11 2338 6520
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email:</strong><br>
+                                contact-sports@gov.in
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Working Hours:</strong><br>
+                                Monday to Friday: 9:00 AM - 5:30 PM<br>
+                                Closed on Public Holidays
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3 class="form-title">Send us a Message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-control" placeholder="Full Name" required>
+                                <div class="form-error" id="nameError">Please enter your name.</div>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-control" placeholder="Email Address" required>
+                                <div class="form-error" id="emailError">Please enter a valid email.</div>
+                            </div>
+                            <div class="form-group">
+                                <select id="subject" class="form-control" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="schemes">Query regarding Schemes</option>
+                                    <option value="events">Event Registration Issue</option>
+                                    <option value="grievance">Grievance / Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="form-error" id="subjectError">Please select a subject.</div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                <div class="form-error" id="messageError">Please enter your message.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">Submit Inquiry</button>
+                            <div id="formSuccess">
+                                <i class="fas fa-check-circle"></i> Message sent successfully!
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" alt="Gov of India Emblem">
+                        <div class="logo-text">
+                            <h2>Department of Sports</h2>
+                            <p>Government of India</p>
+                        </div>
+                    </div>
+                    <p>Dedicated to fostering a culture of sports and building a healthier, stronger nation through active participation and elite athletic support.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#schemes">Programs & Schemes</a></li>
+                        <li><a href="#">RTI Information</a></li>
+                        <li><a href="#">Tenders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Related Portals</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Sports Authority of India</a></li>
+                        <li><a href="#">MyGov</a></li>
+                        <li><a href="#">Fit India</a></li>
+                        <li><a href="#">National Anti-Doping Agency</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <p>Follow us on social media for the latest updates.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Department of Sports, Ministry of Youth Affairs and Sports, Government of India. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal for Scheme Details -->
+    <div id="schemeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h2 id="modalTitle">Scheme Title</h2>
+                <span class="card-category modal-category" id="modalCategory">Category</span>
+                <p id="modalDesc">Scheme detailed description will appear here.</p>
+                
+                <h4 class="mb-10">Key Objectives:</h4>
+                <ul id="modalList">
+                    <li>Objective 1</li>
+                    <li>Objective 2</li>
+                </ul>
+                
+                <button id="applySchemeBtn" class="btn btn-primary mt-20">Apply / Guidelines</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal Message Modal (Replaces standard alerts) -->
+    <div id="messageModal" class="modal">
+        <div class="modal-content text-center">
+            <span class="close-modal close-message">&times;</span>
+            <div class="modal-body" style="padding-top: 15px;">
+                <i id="msgIcon" class="fas fa-info-circle" style="font-size: 3rem; color: var(--saffron); margin-bottom: 20px;"></i>
+                <h2 id="msgTitle" style="color: var(--navy); margin-bottom: 15px;">Notice</h2>
+                <p id="msgText" style="color: var(--text-secondary); margin-bottom: 25px;">Message content here.</p>
+                <button class="btn btn-primary close-message-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
